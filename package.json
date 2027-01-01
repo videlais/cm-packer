@@ -58,7 +58,7 @@
     "outputPath": "release-assets"
   },
   "dependencies": {
-    "adm-zip": "^0.6.1",
+    "adm-zip": "^0.7.2",
     "commander": "^15.1.0",
     "xml2js": "^0.6.2"
   },
